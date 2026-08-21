@@ -18,7 +18,7 @@
 ## Deployed Links
 
 - [Backend](https://api.delivr.dpdns.org/)
-- [Rider Frontend](https://pwa.delivr.dpdns.org/)
+- [Rider Frontend](https://app.delivr.dpdns.org/)
 - [Admin Frontend](https://hq.delivr.dpdns.org/)
 - [APK Download Page](https://www.delivr.dpdns.org/)
 - [APK Server](https://apk.delivr.dpdns.org/)
